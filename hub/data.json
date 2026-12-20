@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "aden-hub",
-  "synced_nz": "2026-12-20 17:00 New Zealand Daylight Time",
-  "auto_refreshed_nz": "2026-12-20 17:03 NZDT",
+  "synced_nz": "2026-12-20 23:32 NZDT",
+  "auto_refreshed_nz": "2026-12-20 23:32 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -92,7 +92,7 @@
       "name": "HomeBot / Sadie (incl. Media Studio)",
       "one_line_goal": "All-in-one local-first desktop AI assistant, Media Studio, Automation Center, and Project Orchestrator.",
       "status": "active",
-      "next_step": "Paste local n8n API key (from http://localhost:5678/settings/api) into HomeBot Settings -> n8n API Key, install HomeBot Setup 1.1.0.exe, verify PR",
+      "next_step": "Paste local n8n API key (from http://localhost:5678/settings/api) into HomeBot Settings -> n8n API Key, install HomeBot Setup 1.1.0.exe, review PR",
       "blocker": "",
       "owner": "Aden",
       "repo": "https://github.com/kingithegreat/Sadie",
@@ -104,7 +104,7 @@
         "last_commit_sha": "47c100b",
         "last_commit_date": "2026-12-19T06:15:59Z",
         "last_commit_msg": "fix(tests,main): resolve all 12 remaining failing test suites (bundle im",
-        "open_prs": 3
+        "open_prs": 4
       },
       "live_check": null
     },
@@ -113,7 +113,7 @@
       "name": "Leila & Flappy Season 1",
       "one_line_goal": "Cohesive educational 2D animated kids series (1080p, zero burned subtitles) with Ancient Pathways pipeline.",
       "status": "active",
-      "next_step": "Review the 9 newly re-rendered Season 1 & 2 animated-rig masters (with crisp syllable-synced Flappy lip-sync) and upload/schedule them to YouTube.",
+      "next_step": "Review and upload the 15 re-rendered Season 1-3 Animated Rigs masters (S01E01-E05, S02E01-E04, S03E01-E06) and Franchise_Upload_Pack (KDP eBooks, Shorts, Teacher Packs, Pitch Deck, Explorer Passport Web App) synced to Drive.",
       "blocker": "",
       "owner": "Antigravity",
       "repo": "https://github.com/kingithegreat/ancient-pathways",
@@ -144,9 +144,9 @@
         "open_prs": 0
       },
       "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 5563
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8004
       }
     },
     {
@@ -171,7 +171,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 176
+        "latency_ms": 606
       }
     },
     {
@@ -195,14 +195,14 @@
       "name": "YouTube Channels (AI Pulse, Hardwood Breakdown, Faith & Modernity)",
       "one_line_goal": "Multi-channel automated YouTube Shorts and explainers orchestrated via HomeBot Media Studio & Clip Studio.",
       "status": "active",
-      "next_step": "Upload ready AI Pulse Shorts (Dec 11 & Dec 18 1080x1920 + upload packs) to YouTube and schedule next Hardwood Breakdown Short.",
+      "next_step": "Upload ready AI Pulse Shorts (Dec 11 & Dec 18 1080x1920 + upload packs); cut 6-8 NBA clips for Hardwood Breakdown Weekly Show EP01 (3D hosts Kev & Katt + HomeBot NBA Studio PR",
       "blocker": "",
       "owner": "Aden",
       "repo": "",
       "repo_slug": "",
       "drive_doc": "https://drive.google.com/drive/folders/1A2ZZGCNuvVhZSu-g4qjBGkATzehhFJ0O",
       "live_url": "",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-20",
       "github": null,
       "live_check": null
     },
@@ -257,15 +257,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-17",
       "github": {
-        "last_commit_sha": "5a9c6bc",
-        "last_commit_date": "2026-12-20T04:03:19Z",
-        "last_commit_msg": "fix(hub): rebase before push to avoid concurrent workflow race",
+        "last_commit_sha": "be835d0",
+        "last_commit_date": "2026-12-20T04:03:48Z",
+        "last_commit_msg": "chore(hub): auto-refresh live status",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 263
+        "latency_ms": 942
       }
     },
     {
@@ -290,7 +290,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 186
+        "latency_ms": 3312
       }
     },
     {
@@ -324,9 +324,9 @@
       "last_checked": "2026-12-17",
       "github": null,
       "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 5563
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8004
       }
     },
     {
