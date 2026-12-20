@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "aden-hub",
-  "synced_nz": "2026-12-20 23:32 NZDT",
-  "auto_refreshed_nz": "2026-12-21 06:07 NZDT",
+  "synced_nz": "2026-12-21 08:20 NZDT",
+  "auto_refreshed_nz": "2026-12-21 08:21 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -10,8 +10,8 @@
   },
   "counts": {
     "active": 7,
-    "waiting_on_aden": 4,
-    "blocked": 2,
+    "waiting_on_aden": 5,
+    "blocked": 1,
     "paused": 3,
     "done": 0
   },
@@ -53,6 +53,14 @@
     }
   ],
   "waiting_on_aden": [
+    {
+      "id": "arcade-forge",
+      "name": "Arcade Forge mobile games",
+      "next_step": "Complete Google Play Console developer profile verification ($25 USD fee already paid) to publish Princess Ninja and ShootEmUp (ShootEmUp PR",
+      "blocker": "Waiting on Play Console developer profile verification ($25 USD fee already paid).",
+      "drive_doc": "https://drive.google.com/drive/folders/1c6lD9t7Sc1CiJFzC1t_DVC-AlPM2U50o",
+      "live_url": ""
+    },
     {
       "id": "wrong-name-novels",
       "name": "Wrong Name novels + Streetlight Tales books",
@@ -99,12 +107,12 @@
       "repo_slug": "kingithegreat/Sadie",
       "drive_doc": "https://drive.google.com/drive/folders/1GsNO5MVd42Lom6nwOIA02db0YKnGCdgQ",
       "live_url": "",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-21",
       "github": {
         "last_commit_sha": "47c100b",
         "last_commit_date": "2026-12-19T06:15:59Z",
         "last_commit_msg": "fix(tests,main): resolve all 12 remaining failing test suites (bundle im",
-        "open_prs": 4
+        "open_prs": 5
       },
       "live_check": null
     },
@@ -144,9 +152,9 @@
         "open_prs": 0
       },
       "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 7996
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8015
       }
     },
     {
@@ -154,24 +162,24 @@
       "name": "Tactical Command (repo: comand)",
       "one_line_goal": "Turn-based squad strategy web game with Capacitor 9 Android shell.",
       "status": "active",
-      "next_step": "Sideload Tactical_Command_APK\\app-debug.apk on S23+ to verify safe-area & back button; install JDK 21 + Android SDK when ready to sign release .aab (npm run android:bundle).",
+      "next_step": "Sideload app-debug.apk on S23+ to verify safe-area & back button; complete Play Console developer profile verification ($25 fee already paid); add ANDROID_KEYSTORE_* repo secrets when ready for signed .aab via release-aab.yml (PR #30 merged).",
       "blocker": "",
       "owner": "Aden",
       "repo": "https://github.com/kingithegreat/comand",
       "repo_slug": "kingithegreat/comand",
       "drive_doc": "https://docs.google.com/document/d/1HTFXm6GaQE78svMbofJK1SUubNOMJHeACPqRhN-rl1U/edit",
       "live_url": "https://comand.vercel.app",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "github": {
-        "last_commit_sha": "7c0b7ba",
-        "last_commit_date": "2026-12-17T10:52:55Z",
-        "last_commit_msg": "feat(android): Capacitor 9 shell + phone polish — ready to start the And",
+        "last_commit_sha": "335afd5",
+        "last_commit_date": "2026-12-20T19:16:32Z",
+        "last_commit_msg": "ci(android): add  GitHub Actions release-aab workflow (#30)",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 165
+        "latency_ms": 708
       }
     },
     {
@@ -210,15 +218,15 @@
       "id": "arcade-forge",
       "name": "Arcade Forge mobile games",
       "one_line_goal": "Portfolio of Android mobile games (Princess Ninja, ShootEmUp, Pokie Palace / slots-game, Vacuum Stimulator).",
-      "status": "blocked",
-      "next_step": "Register Google Play developer account when ready to publish finished Android apps (Princess Ninja and ShootEmUp are ready; ShootEmUp PR",
-      "blocker": "Parked on funds — $25 USD Google Play account fee unlocks finished Android apps (per mission-control).",
+      "status": "waiting_on_aden",
+      "next_step": "Complete Google Play Console developer profile verification ($25 USD fee already paid) to publish Princess Ninja and ShootEmUp (ShootEmUp PR",
+      "blocker": "Waiting on Play Console developer profile verification ($25 USD fee already paid).",
       "owner": "Aden",
       "repo": "https://github.com/kingithegreat/Princess-Ninja",
       "repo_slug": "kingithegreat/Princess-Ninja",
       "drive_doc": "https://drive.google.com/drive/folders/1c6lD9t7Sc1CiJFzC1t_DVC-AlPM2U50o",
       "live_url": "",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-21",
       "github": {
         "last_commit_sha": "87d5818",
         "last_commit_date": "2026-12-05T22:59:29Z",
@@ -257,15 +265,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-17",
       "github": {
-        "last_commit_sha": "c94dbd1",
-        "last_commit_date": "2026-12-20T11:54:52Z",
+        "last_commit_sha": "4493c90",
+        "last_commit_date": "2026-12-20T17:07:18Z",
         "last_commit_msg": "chore(hub): auto-refresh live status",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 355
+        "latency_ms": 842
       }
     },
     {
@@ -290,7 +298,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 2676
+        "latency_ms": 3259
       }
     },
     {
@@ -324,9 +332,9 @@
       "last_checked": "2026-12-17",
       "github": null,
       "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 7996
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8015
       }
     },
     {
