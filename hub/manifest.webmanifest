@@ -1,0 +1,19 @@
+{
+  "name": "Aden Hub",
+  "short_name": "Aden Hub",
+  "description": "1-click project progress, live health, and workspace command hub.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

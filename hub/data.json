@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "source": "aden-hub",
+  "synced_nz": "2026-12-20 17:00 New Zealand Daylight Time",
+  "auto_refreshed_nz": "2026-12-20 17:00 NZDT",
+  "workflow_flags": {
+    "delete_superseded": true,
+    "prefer_in_place_drive_update": true,
+    "drive_cleanup_mode": "trash_on_supersede_never_empty_trash"
+  },
+  "counts": {
+    "active": 7,
+    "waiting_on_aden": 4,
+    "blocked": 2,
+    "paused": 3,
+    "done": 0
+  },
+  "quick_links": [
+    {
+      "label": "Drive Map",
+      "icon": "map",
+      "url": "https://docs.google.com/document/d/1fyfFcuuWwrw5OXsl6UYs9QEDI_2hp_r4Xaf5bU1JYOc/edit"
+    },
+    {
+      "label": "Current Focus",
+      "icon": "target",
+      "url": "https://docs.google.com/document/d/12R3vYfmSLSKT7-9hiomQ6DuqXH56SADbMXxyxmZSQP0/edit"
+    },
+    {
+      "label": "Quick Capture",
+      "icon": "note",
+      "url": "https://docs.google.com/document/d/1hussRuazoQtATezTpkQijM-7CcrdG-eDWlMZpy0QrEo/edit"
+    },
+    {
+      "label": "Nuvu Radio",
+      "icon": "radio",
+      "url": "https://nuvu-radio.vercel.app"
+    },
+    {
+      "label": "Tactical Cmd",
+      "icon": "gamepad",
+      "url": "https://comand.vercel.app"
+    },
+    {
+      "label": "BusinessFlow",
+      "icon": "briefcase",
+      "url": "https://businessflow-722923667291.us-central1.run.app"
+    },
+    {
+      "label": "Portfolio / CV",
+      "icon": "user",
+      "url": "https://kingithegreat-github-io.vercel.app"
+    }
+  ],
+  "waiting_on_aden": [
+    {
+      "id": "wrong-name-novels",
+      "name": "Wrong Name novels + Streetlight Tales books",
+      "next_step": "Decide next publishing/distribution step for compiled EPUB/PDF releases inside 04_Streetlight/Streetlight Tales.",
+      "blocker": "Waiting on Aden to confirm book website / distribution channel.",
+      "drive_doc": "https://docs.google.com/document/d/1n6tkcfmnqHU0PG4mixHu0Ew5PmmHdRymP0t0fdhN6wI/edit",
+      "live_url": ""
+    },
+    {
+      "id": "cert-coach",
+      "name": "Cert Coach (Network+ / CCNA / IT Career Study)",
+      "next_step": "Confirm target certification exam date or study schedule to automate daily quiz drills inside HomeBot Quiz mode.",
+      "blocker": "Waiting on Aden to confirm exam target & study cadence.",
+      "drive_doc": "https://drive.google.com/drive/folders/1HnqUDLORwxbUACPcBuaLFuffBZp8s5PW",
+      "live_url": ""
+    },
+    {
+      "id": "longwhite420",
+      "name": "Longwhite420",
+      "next_step": "Receive first commercially cleared audio uploads from friend to drop live onto the Long White 420 channel on Nuvu Radio.",
+      "blocker": "Waiting on first cleared artist upload for Long White 420 channel.",
+      "drive_doc": "https://docs.google.com/document/d/1-I6-x9PfQenCH_K1JZM0q1Jgt26hpORbEo-1M6xqet4/edit",
+      "live_url": "https://nuvu-radio.vercel.app"
+    },
+    {
+      "id": "whale-bay-land-proposal",
+      "name": "Whale Bay land proposal",
+      "next_step": "Confirm next whanau milestone or document update needed in 10_Whanau_And_Personal.",
+      "blocker": "Waiting on Aden to confirm next whanau step.",
+      "drive_doc": "https://drive.google.com/drive/folders/1yw3TWpNYWAEb9QI0AQfubByBvpTrKq4N",
+      "live_url": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": "homebot-sadie",
+      "name": "HomeBot / Sadie (incl. Media Studio)",
+      "one_line_goal": "All-in-one local-first desktop AI assistant, Media Studio, Automation Center, and Project Orchestrator.",
+      "status": "active",
+      "next_step": "Paste local n8n API key (from http://localhost:5678/settings/api) into HomeBot Settings -> n8n API Key, install HomeBot Setup 1.1.0.exe, verify PR",
+      "blocker": "",
+      "owner": "Aden",
+      "repo": "https://github.com/kingithegreat/Sadie",
+      "repo_slug": "kingithegreat/Sadie",
+      "drive_doc": "https://drive.google.com/drive/folders/1GsNO5MVd42Lom6nwOIA02db0YKnGCdgQ",
+      "live_url": "",
+      "last_checked": "2026-12-20",
+      "github": {
+        "last_commit_sha": "47c100b",
+        "last_commit_date": "2026-12-19T06:15:59Z",
+        "last_commit_msg": "fix(tests,main): resolve all 12 remaining failing test suites (bundle im",
+        "open_prs": 3
+      },
+      "live_check": null
+    },
+    {
+      "id": "leila-and-flappy-s1",
+      "name": "Leila & Flappy Season 1",
+      "one_line_goal": "Cohesive educational 2D animated kids series (1080p, zero burned subtitles) with Ancient Pathways pipeline.",
+      "status": "active",
+      "next_step": "Review the 9 newly re-rendered Season 1 & 2 animated-rig masters (with crisp syllable-synced Flappy lip-sync) and upload/schedule them to YouTube.",
+      "blocker": "",
+      "owner": "Antigravity",
+      "repo": "https://github.com/kingithegreat/ancient-pathways",
+      "repo_slug": "kingithegreat/ancient-pathways",
+      "drive_doc": "https://drive.google.com/drive/folders/10MPR5jRpQzRLl-D0I7sQob_SdGQehzZE",
+      "live_url": "",
+      "last_checked": "2026-12-20",
+      "github": null,
+      "live_check": null
+    },
+    {
+      "id": "nuvu-radio",
+      "name": "Nuvu Radio",
+      "one_line_goal": "Free virtual-live community radio for independent artists (Next.js PWA + Supabase free tier + local Nuvu Radio node).",
+      "status": "active",
+      "next_step": "Continue growing commercially cleared track catalog and channels; keep Vercel deployment and local Nuvu Radio server (127.0.0.1:4320) synced.",
+      "blocker": "",
+      "owner": "Aden",
+      "repo": "https://github.com/kingithegreat/nuvu-radio",
+      "repo_slug": "kingithegreat/nuvu-radio",
+      "drive_doc": "https://docs.google.com/document/d/1-I6-x9PfQenCH_K1JZM0q1Jgt26hpORbEo-1M6xqet4/edit",
+      "live_url": "https://nuvu-radio.vercel.app",
+      "last_checked": "2026-12-17",
+      "github": {
+        "last_commit_sha": "faefa6c",
+        "last_commit_date": "2026-12-14T23:32:43Z",
+        "last_commit_msg": "Merge pull request #9 from kingithegreat/polish-r3",
+        "open_prs": 0
+      },
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 5331
+      }
+    },
+    {
+      "id": "tactical-command",
+      "name": "Tactical Command (repo: comand)",
+      "one_line_goal": "Turn-based squad strategy web game with Capacitor 9 Android shell.",
+      "status": "active",
+      "next_step": "Sideload Tactical_Command_APK\\app-debug.apk on S23+ to verify safe-area & back button; install JDK 21 + Android SDK when ready to sign release .aab (npm run android:bundle).",
+      "blocker": "",
+      "owner": "Aden",
+      "repo": "https://github.com/kingithegreat/comand",
+      "repo_slug": "kingithegreat/comand",
+      "drive_doc": "https://docs.google.com/document/d/1HTFXm6GaQE78svMbofJK1SUubNOMJHeACPqRhN-rl1U/edit",
+      "live_url": "https://comand.vercel.app",
+      "last_checked": "2026-12-18",
+      "github": {
+        "last_commit_sha": "7c0b7ba",
+        "last_commit_date": "2026-12-17T10:52:55Z",
+        "last_commit_msg": "feat(android): Capacitor 9 shell + phone polish — ready to start the And",
+        "open_prs": 0
+      },
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 152
+      }
+    },
+    {
+      "id": "streetlight-records",
+      "name": "Streetlight Records",
+      "one_line_goal": "Virtual music label and visual identity feeding original artists, tracks, and animated storyline MVs into Nuvu Radio.",
+      "status": "active",
+      "next_step": "Lock final soulful tracks for \"Just Smart Enough to Know We Don't Matter\" (9 + 1 hidden FLAVO), populate local audio/clips/renders, and load cleared masters onto Nuvu Radio.",
+      "blocker": "",
+      "owner": "Aden",
+      "repo": "",
+      "repo_slug": "",
+      "drive_doc": "https://drive.google.com/drive/folders/1aumnSDOneWa_oYyojA1ZcLzP5kUm2xNF",
+      "live_url": "",
+      "last_checked": "2026-12-17",
+      "github": null,
+      "live_check": null
+    },
+    {
+      "id": "youtube-channels",
+      "name": "YouTube Channels (AI Pulse, Hardwood Breakdown, Faith & Modernity)",
+      "one_line_goal": "Multi-channel automated YouTube Shorts and explainers orchestrated via HomeBot Media Studio & Clip Studio.",
+      "status": "active",
+      "next_step": "Upload ready AI Pulse Shorts (Dec 11 & Dec 18 1080x1920 + upload packs) to YouTube and schedule next Hardwood Breakdown Short.",
+      "blocker": "",
+      "owner": "Aden",
+      "repo": "",
+      "repo_slug": "",
+      "drive_doc": "https://drive.google.com/drive/folders/1A2ZZGCNuvVhZSu-g4qjBGkATzehhFJ0O",
+      "live_url": "",
+      "last_checked": "2026-12-18",
+      "github": null,
+      "live_check": null
+    },
+    {
+      "id": "arcade-forge",
+      "name": "Arcade Forge mobile games",
+      "one_line_goal": "Portfolio of Android mobile games (Princess Ninja, ShootEmUp, Pokie Palace / slots-game, Vacuum Stimulator).",
+      "status": "blocked",
+      "next_step": "Register Google Play developer account when ready to publish finished Android apps (Princess Ninja and ShootEmUp are ready; ShootEmUp PR",
+      "blocker": "Parked on funds — $25 USD Google Play account fee unlocks finished Android apps (per mission-control).",
+      "owner": "Aden",
+      "repo": "https://github.com/kingithegreat/Princess-Ninja",
+      "repo_slug": "kingithegreat/Princess-Ninja",
+      "drive_doc": "https://drive.google.com/drive/folders/1c6lD9t7Sc1CiJFzC1t_DVC-AlPM2U50o",
+      "live_url": "",
+      "last_checked": "2026-12-20",
+      "github": {
+        "last_commit_sha": "87d5818",
+        "last_commit_date": "2026-12-05T22:59:29Z",
+        "last_commit_msg": "Android Internal-track readiness: env signing, PR Android build, hostabl",
+        "open_prs": 0
+      },
+      "live_check": null
+    },
+    {
+      "id": "wrong-name-novels",
+      "name": "Wrong Name novels + Streetlight Tales books",
+      "one_line_goal": "Original fiction series (\"The Wrong Name in Her Mouth\", \"The Name on the Envelope\") with compiled EPUB/PDF releases and Publishing Kit.",
+      "status": "waiting_on_aden",
+      "next_step": "Decide next publishing/distribution step for compiled EPUB/PDF releases inside 04_Streetlight/Streetlight Tales.",
+      "blocker": "Waiting on Aden to confirm book website / distribution channel.",
+      "owner": "Aden",
+      "repo": "",
+      "repo_slug": "",
+      "drive_doc": "https://docs.google.com/document/d/1n6tkcfmnqHU0PG4mixHu0Ew5PmmHdRymP0t0fdhN6wI/edit",
+      "live_url": "",
+      "last_checked": "2026-12-17",
+      "github": null,
+      "live_check": null
+    },
+    {
+      "id": "cv-website",
+      "name": "CV website (kingithegreat.github.io)",
+      "one_line_goal": "Personal developer portfolio and CV site for Aden Kingi.",
+      "status": "active",
+      "next_step": "Optional — register adenkingi.dev (~NZ$15-22/yr) when ready; GitHub Pages and Vercel deployment are already live.",
+      "blocker": "Custom domain adenkingi.dev parked on funds (per mission-control); live portfolio works without it.",
+      "owner": "Aden",
+      "repo": "https://github.com/kingithegreat/kingithegreat.github.io",
+      "repo_slug": "kingithegreat/kingithegreat.github.io",
+      "drive_doc": "https://drive.google.com/drive/folders/1OS_anmUm6eHQ__iQjdorh41RbGwt-HPs",
+      "live_url": "https://kingithegreat-github-io.vercel.app",
+      "last_checked": "2026-12-17",
+      "github": {
+        "last_commit_sha": "9574fe4",
+        "last_commit_date": "2026-12-19T22:25:12Z",
+        "last_commit_msg": "chore: refresh proof-of-work page (2026-12-19)",
+        "open_prs": 0
+      },
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 438
+      }
+    },
+    {
+      "id": "businessflow",
+      "name": "BusinessFlow",
+      "one_line_goal": "Small-business shopfront builder SaaS deployed on Cloud Run with founding-customer showcase and NZ funding decks.",
+      "status": "blocked",
+      "next_step": "Provision live Stripe keys + enable SMTP/Twilio secrets in Cloud Run (PR #63 NZ$29/NZ$59/NZ$99 pricing is already merged and live; 2026-12-20 check confirmed /api/email-alerts/status and /api/sms/status both return {\"enabled\":false}), then run E2E smoke test.",
+      "blocker": "Smoke test parked on live Stripe keys + enabling live SMTP/Twilio secrets in Cloud Run.",
+      "owner": "Aden",
+      "repo": "https://github.com/kingithegreat/bussnessbuilder",
+      "repo_slug": "kingithegreat/bussnessbuilder",
+      "drive_doc": "https://drive.google.com/drive/folders/1DFkd9SuQCrRzJduEhuvPCdEP43ZMyni8",
+      "live_url": "https://businessflow-722923667291.us-central1.run.app",
+      "last_checked": "2026-12-20",
+      "github": {
+        "last_commit_sha": "ac6a58f",
+        "last_commit_date": "2026-12-05T22:54:04Z",
+        "last_commit_msg": "F13: NZD self-service pricing (Starter NZ$29 / Pro NZ$59 / Business NZ$9",
+        "open_prs": 0
+      },
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 505
+      }
+    },
+    {
+      "id": "cert-coach",
+      "name": "Cert Coach (Network+ / CCNA / IT Career Study)",
+      "one_line_goal": "IT certification course materials and 10-hour Digital Workspace Technician interview study plan in 09_Career_And_Portfolio.",
+      "status": "waiting_on_aden",
+      "next_step": "Confirm target certification exam date or study schedule to automate daily quiz drills inside HomeBot Quiz mode.",
+      "blocker": "Waiting on Aden to confirm exam target & study cadence.",
+      "owner": "Aden",
+      "repo": "",
+      "repo_slug": "",
+      "drive_doc": "https://drive.google.com/drive/folders/1HnqUDLORwxbUACPcBuaLFuffBZp8s5PW",
+      "live_url": "",
+      "last_checked": "2026-12-17",
+      "github": null,
+      "live_check": null
+    },
+    {
+      "id": "longwhite420",
+      "name": "Longwhite420",
+      "one_line_goal": "Founding rival artist channel",
+      "status": "waiting_on_aden",
+      "next_step": "Receive first commercially cleared audio uploads from friend to drop live onto the Long White 420 channel on Nuvu Radio.",
+      "blocker": "Waiting on first cleared artist upload for Long White 420 channel.",
+      "owner": "Aden",
+      "repo": "",
+      "repo_slug": "",
+      "drive_doc": "https://docs.google.com/document/d/1-I6-x9PfQenCH_K1JZM0q1Jgt26hpORbEo-1M6xqet4/edit",
+      "live_url": "https://nuvu-radio.vercel.app",
+      "last_checked": "2026-12-17",
+      "github": null,
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 5331
+      }
+    },
+    {
+      "id": "runescape-autoclicker",
+      "name": "RuneScape auto clicker",
+      "one_line_goal": "Windows 11 multipoint auto-clicker with 20 points, randomized delays, global hotkeys, and live status HUD.",
+      "status": "paused",
+      "next_step": "Local folder exists at [local folder] (plus [local folder]); resume only when new features are wanted.",
+      "blocker": "",
+      "owner": "Aden",
+      "repo": "https://github.com/kingithegreat/runescape-autoclicker",
+      "repo_slug": "kingithegreat/runescape-autoclicker",
+      "drive_doc": "https://docs.google.com/document/d/1n4MdaW8gbbVbZBX3_F1KCDFg3Ogn4XHF1Qfp_vTOSTU/edit",
+      "live_url": "",
+      "last_checked": "2026-12-17",
+      "github": null,
+      "live_check": null
+    },
+    {
+      "id": "retrobat-emulation",
+      "name": "RetroBat emulation",
+      "one_line_goal": "unknown - Aden to confirm",
+      "status": "paused",
+      "next_step": "Paused (2026-12-20) to clear Waiting on Aden queue; resume when local path/goal is confirmed.",
+      "blocker": "",
+      "owner": "Aden",
+      "repo": "",
+      "repo_slug": "",
+      "drive_doc": "",
+      "live_url": "",
+      "last_checked": "2026-12-20",
+      "github": null,
+      "live_check": null
+    },
+    {
+      "id": "whale-bay-land-proposal",
+      "name": "Whale Bay land proposal",
+      "one_line_goal": "Whanau whenua proposal and household planning records housed in 10_Whanau_And_Personal.",
+      "status": "waiting_on_aden",
+      "next_step": "Confirm next whanau milestone or document update needed in 10_Whanau_And_Personal.",
+      "blocker": "Waiting on Aden to confirm next whanau step.",
+      "owner": "Aden",
+      "repo": "",
+      "repo_slug": "",
+      "drive_doc": "https://drive.google.com/drive/folders/1yw3TWpNYWAEb9QI0AQfubByBvpTrKq4N",
+      "live_url": "",
+      "last_checked": "2026-12-17",
+      "github": null,
+      "live_check": null
+    },
+    {
+      "id": "phone-resale",
+      "name": "Phone resale",
+      "one_line_goal": "unknown - Aden to confirm",
+      "status": "paused",
+      "next_step": "Paused (2026-12-20) to clear Waiting on Aden queue; resume when Drive sheet/workflow is wanted.",
+      "blocker": "",
+      "owner": "Aden",
+      "repo": "",
+      "repo_slug": "",
+      "drive_doc": "",
+      "live_url": "",
+      "last_checked": "2026-12-20",
+      "github": null,
+      "live_check": null
+    }
+  ]
+}
