@@ -146,7 +146,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 5331
+        "latency_ms": 5967
       }
     },
     {
@@ -171,7 +171,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 152
+        "latency_ms": 39
       }
     },
     {
@@ -257,15 +257,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-17",
       "github": {
-        "last_commit_sha": "9574fe4",
-        "last_commit_date": "2026-12-19T22:25:12Z",
-        "last_commit_msg": "chore: refresh proof-of-work page (2026-12-19)",
+        "last_commit_sha": "1c65468",
+        "last_commit_date": "2026-12-20T04:00:19Z",
+        "last_commit_msg": "feat(hub): add auto-updating 1-click Aden Hub mobile PWA",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 438
+        "latency_ms": 167
       }
     },
     {
@@ -290,7 +290,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 505
+        "latency_ms": 166
       }
     },
     {
@@ -326,7 +326,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 5331
+        "latency_ms": 5967
       }
     },
     {
