@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "aden-hub",
   "synced_nz": "2026-12-20 17:00 New Zealand Daylight Time",
-  "auto_refreshed_nz": "2026-12-20 17:00 NZDT",
+  "auto_refreshed_nz": "2026-12-20 17:03 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -146,7 +146,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 5967
+        "latency_ms": 5563
       }
     },
     {
@@ -171,7 +171,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 39
+        "latency_ms": 176
       }
     },
     {
@@ -257,15 +257,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-17",
       "github": {
-        "last_commit_sha": "1c65468",
-        "last_commit_date": "2026-12-20T04:00:19Z",
-        "last_commit_msg": "feat(hub): add auto-updating 1-click Aden Hub mobile PWA",
+        "last_commit_sha": "5a9c6bc",
+        "last_commit_date": "2026-12-20T04:03:19Z",
+        "last_commit_msg": "fix(hub): rebase before push to avoid concurrent workflow race",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 167
+        "latency_ms": 263
       }
     },
     {
@@ -290,7 +290,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 166
+        "latency_ms": 186
       }
     },
     {
@@ -326,7 +326,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 5967
+        "latency_ms": 5563
       }
     },
     {
