@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "source": "aden-hub",
-  "synced_nz": "2026-12-21 08:20 NZDT",
-  "auto_refreshed_nz": "2026-12-21 08:21 NZDT",
+  "synced_nz": "2026-12-21 08:36 NZDT",
+  "auto_refreshed_nz": "2026-12-21 08:36 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
     "drive_cleanup_mode": "trash_on_supersede_never_empty_trash"
   },
   "counts": {
-    "active": 7,
+    "active": 8,
     "waiting_on_aden": 5,
     "blocked": 1,
     "paused": 3,
@@ -56,7 +56,7 @@
     {
       "id": "arcade-forge",
       "name": "Arcade Forge mobile games",
-      "next_step": "Complete Google Play Console developer profile verification ($25 USD fee already paid) to publish Princess Ninja and ShootEmUp (ShootEmUp PR",
+      "next_step": "Complete Google Play Console developer profile verification ($25 USD fee already paid) to publish Princess Ninja and ShootEmUp (ShootEmUp PR #24 merged).",
       "blocker": "Waiting on Play Console developer profile verification ($25 USD fee already paid).",
       "drive_doc": "https://drive.google.com/drive/folders/1c6lD9t7Sc1CiJFzC1t_DVC-AlPM2U50o",
       "live_url": ""
@@ -100,7 +100,7 @@
       "name": "HomeBot / Sadie (incl. Media Studio)",
       "one_line_goal": "All-in-one local-first desktop AI assistant, Media Studio, Automation Center, and Project Orchestrator.",
       "status": "active",
-      "next_step": "Paste local n8n API key (from http://localhost:5678/settings/api) into HomeBot Settings -> n8n API Key, install HomeBot Setup 1.1.0.exe, review PR",
+      "next_step": "Paste local n8n API key (from http://localhost:5678/settings/api) into HomeBot Settings -> n8n API Key, install HomeBot Setup 1.1.0.exe, track PR",
       "blocker": "",
       "owner": "Aden",
       "repo": "https://github.com/kingithegreat/Sadie",
@@ -108,12 +108,7 @@
       "drive_doc": "https://drive.google.com/drive/folders/1GsNO5MVd42Lom6nwOIA02db0YKnGCdgQ",
       "live_url": "",
       "last_checked": "2026-12-21",
-      "github": {
-        "last_commit_sha": "47c100b",
-        "last_commit_date": "2026-12-19T06:15:59Z",
-        "last_commit_msg": "fix(tests,main): resolve all 12 remaining failing test suites (bundle im",
-        "open_prs": 5
-      },
+      "github": null,
       "live_check": null
     },
     {
@@ -127,8 +122,8 @@
       "repo": "https://github.com/kingithegreat/ancient-pathways",
       "repo_slug": "kingithegreat/ancient-pathways",
       "drive_doc": "https://drive.google.com/drive/folders/10MPR5jRpQzRLl-D0I7sQob_SdGQehzZE",
-      "live_url": "",
-      "last_checked": "2026-12-20",
+      "live_url": "https://kingithegreat.github.io/ancient-pathways-passport/",
+      "last_checked": "2026-12-21",
       "github": null,
       "live_check": null
     },
@@ -145,17 +140,8 @@
       "drive_doc": "https://docs.google.com/document/d/1-I6-x9PfQenCH_K1JZM0q1Jgt26hpORbEo-1M6xqet4/edit",
       "live_url": "https://nuvu-radio.vercel.app",
       "last_checked": "2026-12-17",
-      "github": {
-        "last_commit_sha": "faefa6c",
-        "last_commit_date": "2026-12-14T23:32:43Z",
-        "last_commit_msg": "Merge pull request #9 from kingithegreat/polish-r3",
-        "open_prs": 0
-      },
-      "live_check": {
-        "ok": false,
-        "status": 0,
-        "latency_ms": 8015
-      }
+      "github": null,
+      "live_check": null
     },
     {
       "id": "tactical-command",
@@ -170,17 +156,8 @@
       "drive_doc": "https://docs.google.com/document/d/1HTFXm6GaQE78svMbofJK1SUubNOMJHeACPqRhN-rl1U/edit",
       "live_url": "https://comand.vercel.app",
       "last_checked": "2026-12-21",
-      "github": {
-        "last_commit_sha": "335afd5",
-        "last_commit_date": "2026-12-20T19:16:32Z",
-        "last_commit_msg": "ci(android): add  GitHub Actions release-aab workflow (#30)",
-        "open_prs": 0
-      },
-      "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 708
-      }
+      "github": null,
+      "live_check": null
     },
     {
       "id": "streetlight-records",
@@ -219,7 +196,7 @@
       "name": "Arcade Forge mobile games",
       "one_line_goal": "Portfolio of Android mobile games (Princess Ninja, ShootEmUp, Pokie Palace / slots-game, Vacuum Stimulator).",
       "status": "waiting_on_aden",
-      "next_step": "Complete Google Play Console developer profile verification ($25 USD fee already paid) to publish Princess Ninja and ShootEmUp (ShootEmUp PR",
+      "next_step": "Complete Google Play Console developer profile verification ($25 USD fee already paid) to publish Princess Ninja and ShootEmUp (ShootEmUp PR #24 merged).",
       "blocker": "Waiting on Play Console developer profile verification ($25 USD fee already paid).",
       "owner": "Aden",
       "repo": "https://github.com/kingithegreat/Princess-Ninja",
@@ -227,12 +204,7 @@
       "drive_doc": "https://drive.google.com/drive/folders/1c6lD9t7Sc1CiJFzC1t_DVC-AlPM2U50o",
       "live_url": "",
       "last_checked": "2026-12-21",
-      "github": {
-        "last_commit_sha": "87d5818",
-        "last_commit_date": "2026-12-05T22:59:29Z",
-        "last_commit_msg": "Android Internal-track readiness: env signing, PR Android build, hostabl",
-        "open_prs": 0
-      },
+      "github": null,
       "live_check": null
     },
     {
@@ -263,18 +235,9 @@
       "repo_slug": "kingithegreat/kingithegreat.github.io",
       "drive_doc": "https://drive.google.com/drive/folders/1OS_anmUm6eHQ__iQjdorh41RbGwt-HPs",
       "live_url": "https://kingithegreat-github-io.vercel.app",
-      "last_checked": "2026-12-17",
-      "github": {
-        "last_commit_sha": "4493c90",
-        "last_commit_date": "2026-12-20T17:07:18Z",
-        "last_commit_msg": "chore(hub): auto-refresh live status",
-        "open_prs": 0
-      },
-      "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 842
-      }
+      "last_checked": "2026-12-21",
+      "github": null,
+      "live_check": null
     },
     {
       "id": "businessflow",
@@ -289,17 +252,8 @@
       "drive_doc": "https://drive.google.com/drive/folders/1DFkd9SuQCrRzJduEhuvPCdEP43ZMyni8",
       "live_url": "https://businessflow-722923667291.us-central1.run.app",
       "last_checked": "2026-12-20",
-      "github": {
-        "last_commit_sha": "ac6a58f",
-        "last_commit_date": "2026-12-05T22:54:04Z",
-        "last_commit_msg": "F13: NZD self-service pricing (Starter NZ$29 / Pro NZ$59 / Business NZ$9",
-        "open_prs": 0
-      },
-      "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 3259
-      }
+      "github": null,
+      "live_check": null
     },
     {
       "id": "cert-coach",
@@ -331,11 +285,7 @@
       "live_url": "https://nuvu-radio.vercel.app",
       "last_checked": "2026-12-17",
       "github": null,
-      "live_check": {
-        "ok": false,
-        "status": 0,
-        "latency_ms": 8015
-      }
+      "live_check": null
     },
     {
       "id": "runescape-autoclicker",
@@ -382,6 +332,22 @@
       "drive_doc": "https://drive.google.com/drive/folders/1yw3TWpNYWAEb9QI0AQfubByBvpTrKq4N",
       "live_url": "",
       "last_checked": "2026-12-17",
+      "github": null,
+      "live_check": null
+    },
+    {
+      "id": "aden-hub",
+      "name": "Aden Hub (Portfolio Tracker & Mobile PWA)",
+      "one_line_goal": "Single source of truth for all projects, workflow flags (delete_superseded), and auto-updating mobile status PWA.",
+      "status": "active",
+      "next_step": "Keep projects.yaml updated after major milestones; refresh-hub.yml auto-syncs the mobile PWA every 6 hours.",
+      "blocker": "",
+      "owner": "Aden",
+      "repo": "https://github.com/kingithegreat/aden-hub",
+      "repo_slug": "kingithegreat/aden-hub",
+      "drive_doc": "https://docs.google.com/document/d/1fyfFcuuWwrw5OXsl6UYs9QEDI_2hp_r4Xaf5bU1JYOc/edit",
+      "live_url": "https://kingithegreat-github-io.vercel.app/hub/",
+      "last_checked": "2026-12-21",
       "github": null,
       "live_check": null
     },
