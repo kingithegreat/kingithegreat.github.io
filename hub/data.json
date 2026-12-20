@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "aden-hub",
   "synced_nz": "2026-12-20 23:32 NZDT",
-  "auto_refreshed_nz": "2026-12-21 00:54 NZDT",
+  "auto_refreshed_nz": "2026-12-21 06:07 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -146,7 +146,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 6275
+        "latency_ms": 7996
       }
     },
     {
@@ -171,7 +171,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 133
+        "latency_ms": 165
       }
     },
     {
@@ -257,15 +257,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-17",
       "github": {
-        "last_commit_sha": "52449e0",
-        "last_commit_date": "2026-12-20T10:32:47Z",
-        "last_commit_msg": "chore(hub): sync latest project statuses and NBA Studio / Franchise Pack",
+        "last_commit_sha": "c94dbd1",
+        "last_commit_date": "2026-12-20T11:54:52Z",
+        "last_commit_msg": "chore(hub): auto-refresh live status",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 282
+        "latency_ms": 355
       }
     },
     {
@@ -290,7 +290,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 3424
+        "latency_ms": 2676
       }
     },
     {
@@ -326,7 +326,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 6275
+        "latency_ms": 7996
       }
     },
     {
