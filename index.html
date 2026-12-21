@@ -824,15 +824,17 @@
     .actions{animation-delay:.64s}
     @keyframes rise{to{opacity:1;transform:none}}
 
-    @supports (animation-timeline: view()){
-      .job,.method > div,.history > div,.contact .tile{
-        animation:seat linear both;
-        animation-timeline:view();
-        animation-range:entry 4% entry 60%;
-      }
-      @keyframes seat{
-        from{opacity:0;transform:translateY(26px)}
-        to{opacity:1;transform:none}
+    @media (min-width: 721px){
+      @supports (animation-timeline: view()){
+        .job,.method > div,.history > div,.contact .tile{
+          animation:seat linear both;
+          animation-timeline:view();
+          animation-range:entry 0% entry 28%;
+        }
+        @keyframes seat{
+          from{opacity:.15;transform:translateY(18px)}
+          to{opacity:1;transform:none}
+        }
       }
     }
   }
