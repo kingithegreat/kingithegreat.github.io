@@ -325,10 +325,11 @@
   @media (max-width:720px){
     .nav a.link.hide-s{display:none}
   }
-  @media (max-width:460px){
-    .nav{padding-left:12px}
-    .nav a.link{padding:9px 9px}
+  @media (max-width:560px){
+    .nav{padding:7px 7px 7px 10px;gap:2px}
     .nav .brand{display:none}
+    .nav a.link{padding:8px 10px;font-size:12px}
+    .nav .cv{padding:9px 14px;font-size:12px;margin-left:4px}
   }
 
   /* ---------- Hero ---------- */
@@ -529,6 +530,24 @@
   .job h3 a{text-decoration:none;border-bottom:2px solid var(--edge-bright);transition:border-color .15s ease,color .15s ease}
   .job h3 a:hover{color:var(--fern);border-color:var(--fern)}
   .job p{margin:0}
+  .job-shot{
+    display:block;
+    margin:2px 0 2px;
+    border-radius:14px;
+    overflow:hidden;
+    border:1px solid var(--edge);
+    aspect-ratio:16/9;
+    background:rgba(16,12,58,.6);
+  }
+  .job-shot img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:top center;
+    display:block;
+    transition:transform .35s ease;
+  }
+  .job:hover .job-shot img{transform:scale(1.03)}
   .stack{
     font-family:var(--data);
     font-size:12px;
@@ -931,6 +950,9 @@
     <article class="job tile b2">
       <div class="job-id">Web application — SaaS <span class="tag live">Live</span></div>
       <h3><a href="https://businessflow-722923667291.us-central1.run.app" target="_blank" rel="noopener noreferrer">BusinessFlow</a></h3>
+      <a class="job-shot" href="https://businessflow-722923667291.us-central1.run.app" target="_blank" rel="noopener noreferrer" aria-label="Preview of BusinessFlow">
+        <img src="assets/preview-businessflow.webp" alt="BusinessFlow live interface preview" width="720" height="405" loading="eager" decoding="async">
+      </a>
       <p>A tool for New Zealand sole traders and small businesses to build a professional web presence and take payment, without hiring anybody. Subscription billing, file uploads, discount codes and per-customer branding. Deployed continuously — a merge to main reaches production in under four minutes.</p>
       <p class="stack">Angular · TypeScript · Node.js SSR · Firebase · Stripe · Google Cloud Run</p>
       <ul class="figures">
@@ -943,6 +965,9 @@
     <article class="job tile b3">
       <div class="job-id">Web application — PWA <span class="tag live">Live</span></div>
       <h3><a href="https://nuvu-radio.vercel.app" target="_blank" rel="noopener noreferrer">Nuvu Radio</a></h3>
+      <a class="job-shot" href="https://nuvu-radio.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Preview of Nuvu Radio">
+        <img src="assets/preview-nuvu-radio.webp" alt="Nuvu Radio live interface preview" width="720" height="405" loading="eager" decoding="async">
+      </a>
       <p>Free virtual-live community radio for independent artists. Streams continuous station rotations in a responsive web player backed by Supabase and a local broadcast node.</p>
       <p class="stack">Next.js · TypeScript · Supabase · Vercel</p>
       <ul class="figures">
@@ -955,6 +980,9 @@
     <article class="job tile b3">
       <div class="job-id">Web &amp; mobile — game <span class="tag live">Live</span></div>
       <h3><a href="https://comand.vercel.app" target="_blank" rel="noopener noreferrer">Tactical Command</a></h3>
+      <a class="job-shot" href="https://comand.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Preview of Tactical Command">
+        <img src="assets/preview-tactical-command.webp" alt="Tactical Command live interface preview" width="720" height="405" loading="eager" decoding="async">
+      </a>
       <p>A turn-based squad tactics game in the browser, with low-poly 3D units rendered in WebGL, a campaign, online matchmaking, and a Capacitor 9 Android shell with automated CI release builds.</p>
       <p class="stack">TypeScript · React · Three.js · Firebase · Capacitor</p>
       <ul class="figures">
@@ -991,6 +1019,9 @@
     <article class="job tile b3">
       <div class="job-id">Web application — interactive <span class="tag live">Live</span></div>
       <h3><a href="https://kingithegreat.github.io/ancient-pathways-passport/" target="_blank" rel="noopener noreferrer">Explorer Passport</a></h3>
+      <a class="job-shot" href="https://kingithegreat.github.io/ancient-pathways-passport/" target="_blank" rel="noopener noreferrer" aria-label="Preview of Explorer Passport">
+        <img src="assets/preview-explorer-passport.webp" alt="Explorer Passport live interface preview" width="720" height="405" loading="eager" decoding="async">
+      </a>
       <p>Interactive companion web app for the Leila &amp; Flappy children's educational series, featuring character voice playback, explorer stamps and fast static delivery.</p>
       <p class="stack">JavaScript · HTML · CSS · GitHub Pages</p>
       <ul class="figures">
@@ -1081,15 +1112,17 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>Background</h2>
-      <span class="eyebrow">Study &amp; work</span>
+      <span class="eyebrow">Skills &amp; experience</span>
     </div>
     <div class="history">
       <div class="tile">
-        <h3>Education</h3>
+        <h3>IT support &amp; skills</h3>
         <ul>
-          <li><b>2026</b><span>Bachelor of Applied Information Technology, Level 7<em>Toi Ohomai Institute of Technology — 92% average</em></span></li>
-          <li><b>Prior</b><span>Diploma in Software Development, Level 6<em>Toi Ohomai Institute of Technology</em></span></li>
-          <li><b>2009–12</b><span>Diploma in Sport &amp; Recreation, Level 5 &amp; 6<em>Toi Ohomai Institute of Technology</em></span></li>
+          <li><b>Support</b><span>Hardware &amp; software troubleshooting<em>Windows 11, devices, Microsoft 365 &amp; ITIL-style incident resolution</em></span></li>
+          <li><b>Customer</b><span>Clear technical communication<em>Translating device &amp; plan details into plain advice (Phone Life &amp; retail)</em></span></li>
+          <li><b>Frontend</b><span>TypeScript, React, Angular, Next.js<em>Responsive web apps, PWAs, Three.js WebGL &amp; accessible UI</em></span></li>
+          <li><b>Systems</b><span>Node.js, Electron, Firebase, Supabase<em>Local AI (Ollama), SQLite, n8n automation &amp; Google Cloud Run</em></span></li>
+          <li><b>Delivery</b><span>Git, GitHub Actions, automated testing<em>CI/CD pipelines, Capacitor Android builds &amp; Rojo / Luau</em></span></li>
         </ul>
       </div>
       <div class="tile">
