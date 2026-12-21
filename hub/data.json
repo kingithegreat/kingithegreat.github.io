@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "aden-hub",
   "synced_nz": "2026-12-22 00:07 NZDT",
-  "auto_refreshed_nz": "2026-12-22 00:07 NZDT",
+  "auto_refreshed_nz": "2026-12-22 03:50 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -108,7 +108,12 @@
       "drive_doc": "https://drive.google.com/drive/folders/1GsNO5MVd42Lom6nwOIA02db0YKnGCdgQ",
       "live_url": "",
       "last_checked": "2026-12-21",
-      "github": null,
+      "github": {
+        "last_commit_sha": "f04aa17",
+        "last_commit_date": "2026-12-21T01:29:06Z",
+        "last_commit_msg": "feat(nba-studio): add NBA Studio card, IPC handlers, and n8n workflow (#",
+        "open_prs": 2
+      },
       "live_check": null
     },
     {
@@ -125,7 +130,11 @@
       "live_url": "https://kingithegreat.github.io/ancient-pathways-passport/",
       "last_checked": "2026-12-21",
       "github": null,
-      "live_check": null
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 237
+      }
     },
     {
       "id": "nuvu-radio",
@@ -140,8 +149,17 @@
       "drive_doc": "https://docs.google.com/document/d/1-I6-x9PfQenCH_K1JZM0q1Jgt26hpORbEo-1M6xqet4/edit",
       "live_url": "https://nuvu-radio.vercel.app",
       "last_checked": "2026-12-17",
-      "github": null,
-      "live_check": null
+      "github": {
+        "last_commit_sha": "faefa6c",
+        "last_commit_date": "2026-12-14T23:32:43Z",
+        "last_commit_msg": "Merge pull request #9 from kingithegreat/polish-r3",
+        "open_prs": 0
+      },
+      "live_check": {
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8000
+      }
     },
     {
       "id": "tactical-command",
@@ -156,8 +174,17 @@
       "drive_doc": "https://docs.google.com/document/d/1HTFXm6GaQE78svMbofJK1SUubNOMJHeACPqRhN-rl1U/edit",
       "live_url": "https://comand.vercel.app",
       "last_checked": "2026-12-21",
-      "github": null,
-      "live_check": null
+      "github": {
+        "last_commit_sha": "335afd5",
+        "last_commit_date": "2026-12-20T19:16:32Z",
+        "last_commit_msg": "ci(android): add  GitHub Actions release-aab workflow (#30)",
+        "open_prs": 0
+      },
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 260
+      }
     },
     {
       "id": "streetlight-records",
@@ -204,7 +231,12 @@
       "drive_doc": "https://drive.google.com/drive/folders/1c6lD9t7Sc1CiJFzC1t_DVC-AlPM2U50o",
       "live_url": "",
       "last_checked": "2026-12-21",
-      "github": null,
+      "github": {
+        "last_commit_sha": "87d5818",
+        "last_commit_date": "2026-12-05T22:59:29Z",
+        "last_commit_msg": "Android Internal-track readiness: env signing, PR Android build, hostabl",
+        "open_prs": 0
+      },
       "live_check": null
     },
     {
@@ -236,8 +268,17 @@
       "drive_doc": "https://drive.google.com/drive/folders/1OS_anmUm6eHQ__iQjdorh41RbGwt-HPs",
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-21",
-      "github": null,
-      "live_check": null
+      "github": {
+        "last_commit_sha": "ec2a2f0",
+        "last_commit_date": "2026-12-21T11:07:52Z",
+        "last_commit_msg": "chore(hub): sync data.json with EP01 v3 seamless master",
+        "open_prs": 0
+      },
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 296
+      }
     },
     {
       "id": "businessflow",
@@ -252,8 +293,17 @@
       "drive_doc": "https://drive.google.com/drive/folders/1DFkd9SuQCrRzJduEhuvPCdEP43ZMyni8",
       "live_url": "https://businessflow-722923667291.us-central1.run.app",
       "last_checked": "2026-12-20",
-      "github": null,
-      "live_check": null
+      "github": {
+        "last_commit_sha": "ac6a58f",
+        "last_commit_date": "2026-12-05T22:54:04Z",
+        "last_commit_msg": "F13: NZD self-service pricing (Starter NZ$29 / Pro NZ$59 / Business NZ$9",
+        "open_prs": 0
+      },
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 3949
+      }
     },
     {
       "id": "cert-coach",
@@ -285,7 +335,11 @@
       "live_url": "https://nuvu-radio.vercel.app",
       "last_checked": "2026-12-17",
       "github": null,
-      "live_check": null
+      "live_check": {
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8000
+      }
     },
     {
       "id": "runescape-autoclicker",
@@ -349,7 +403,11 @@
       "live_url": "https://kingithegreat-github-io.vercel.app/hub/",
       "last_checked": "2026-12-21",
       "github": null,
-      "live_check": null
+      "live_check": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 362
+      }
     },
     {
       "id": "phone-resale",
