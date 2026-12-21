@@ -1,21 +1,19 @@
 # HANDOFF — CV Website & Aden Hub PWA (`kingithegreat.github.io`)
-- **Updated:** 2026-12-22 00:25 NZDT
+- **Updated:** 2026-12-22 09:20 NZDT
 - **Last Tool:** Antigravity
-- **Branch:** `main` (live at `ec2a2f0`; local polish commit ahead — awaiting Aden's push OK)
+- **Branch:** `main` (synced with `origin/main` at `d1b2baf`, plus this local HANDOFF update)
 
 ## Verified State
 - Live deployment verified (`HTTP 200`) on GitHub Pages (`https://kingithegreat.github.io/`) and Vercel (`https://kingithegreat-github-io.vercel.app/`), including `work.html`, `cv/aden-kingi-cv.pdf` (`778,817` bytes, 2 pages), `og.png` (`117,133` bytes), and all 4 `.webp` previews (`10.9–48.5 KB`).
-- Live CI screenshots (`ci-screenshots`) inspected: desktop hero & 390px mobile hero/nav are crisp; fixed two issues found in `mobile-full.png`:
-  - `index.html`: scoped `@supports (animation-timeline: view())` scroll-reveal to `@media (min-width: 721px)` with softer `from{opacity:.15;transform:translateY(18px)}` and `entry 0% entry 28%` so tall mobile cards are always immediately visible.
-  - `.github/workflows/visual-verify.yml`: added `paths:` filter (`index.html`, `work.html`, `assets/**`, `.github/workflows/visual-verify.yml`) so it skips 6-hourly `hub/data.json` syncs, and switched full-page captures to `deviceScaleFactor: 1` to avoid Chromium's 16,384px texture cap on tall mobile pages.
+- Mobile scroll-reveal fix (`789fd53`) and scoped `visual-verify.yml` (`paths:` + `deviceScaleFactor: 1` for full-page captures) are live; `Visual verify` run `50888831472` passed (`success`).
+- `WORK_PAT` secret added and verified live: `Refresh proof-of-work page` run `50890078609` passed in 17s, pushed `d1b2baf` (`23/23 repos resolved, 739 tests counted across 9 suites`, `9 pushed in the last 90 days`, languages `Luau, TypeScript, JavaScript, HTML`, zero carry-over warning).
+- `cv-source.html` restored and used to regenerate the 2-page `cv/aden-kingi-cv.pdf`.
 - Milestone logged in `aden-hub/projects.yaml` (`last_checked: "2026-12-22"`).
 
 ## Known Issues / Blockers
-- Local mobile/CI fix commit on `main` not pushed yet (awaiting Aden's explicit push OK).
-- `WORK_PAT` secret in GitHub Actions is missing (`gh secret list` returned empty), so `work.html` carries over the `692` private Roblox game test counts.
 - Custom domain `adenkingi.dev` (`~NZ$15–22/yr`) is parked on funds; live GitHub Pages & Vercel deployments work fine without it.
 
 ## Exact Next 3 Steps
-1. Review and approve `git push origin main` to ship the mobile scroll-reveal fix and scoped `visual-verify.yml`.
-2. Add a `WORK_PAT` classic token (`repo` read scope) in GitHub Actions Secrets (`Settings -> Secrets and variables -> Actions`) and run **Refresh proof-of-work page**.
-3. Optional: add LinkedIn card if active, or register and attach `adenkingi.dev` when ready.
+1. Re-sync `/hub/data.json` via `aden-hub/scripts/sync_hub_app.py` after major `projects.yaml` milestones (auto-refreshed every 6 hours too).
+2. Keep portfolio project cards & `cv-source.html` updated as new apps ship (e.g., Play Console release of Tactical Command / Princess Ninja).
+3. Optional: add a LinkedIn link card if active, or register and attach `adenkingi.dev` when ready.
