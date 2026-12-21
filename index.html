@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aden Kingi — Software Developer, Tauranga NZ</title>
-<meta name="description" content="Software developer in Tauranga, New Zealand. Bachelor of Applied Information Technology, 92% average. Builds desktop AI tooling, web apps and games — 27 repositories, two products live.">
+<meta name="description" content="Software developer in Tauranga, New Zealand. Bachelor of Applied Information Technology, 92% average. Builds desktop AI tooling, web apps and games — 39 repositories, six live apps and games.">
 <meta name="author" content="Aden Kingi">
 <meta name="theme-color" content="#141043">
 <link rel="canonical" href="https://kingithegreat.github.io/">
 <meta property="og:title" content="Aden Kingi — Software Developer">
-<meta property="og:description" content="Tauranga, New Zealand. 27 repositories, nine games, one AI desktop assistant, two products live.">
+<meta property="og:description" content="Tauranga, New Zealand. 39 repositories, nine Roblox games, a local-first AI desktop assistant, and six live apps and games.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kingithegreat.github.io/">
 <meta property="og:image" content="https://kingithegreat.github.io/og.png">
@@ -18,6 +18,44 @@
 <meta property="og:locale" content="en_NZ">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://kingithegreat.github.io/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aden Kingi",
+  "jobTitle": "Software Developer & IT Graduate",
+  "url": "https://kingithegreat.github.io/",
+  "email": "mailto:adenkingi@hotmail.com",
+  "image": "https://kingithegreat.github.io/assets/headshot.webp",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tauranga",
+    "addressRegion": "Bay of Plenty",
+    "addressCountry": "NZ"
+  },
+  "alumniOf": {
+    "@type": "EducationalOrganization",
+    "name": "Toi Ohomai Institute of Technology"
+  },
+  "sameAs": [
+    "https://github.com/kingithegreat"
+  ],
+  "knowsAbout": [
+    "TypeScript",
+    "React",
+    "Angular",
+    "Next.js",
+    "Electron",
+    "Node.js",
+    "Luau",
+    "Firebase",
+    "Supabase",
+    "Google Cloud Run",
+    "GitHub Actions",
+    "Technical Support"
+  ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%235CE0BE'/><stop offset='1' stop-color='%237FE9F5'/></linearGradient></defs><rect width='32' height='32' rx='8' fill='%23181352'/><text x='16' y='22' font-family='monospace' font-size='14' font-weight='700' text-anchor='middle' fill='url(%23g)'>AK</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -586,8 +624,7 @@
       opacity:0;transition:opacity .25s ease;
     }
     .tile:hover::after{opacity:1}
-    .job.tile:hover{translate:0 -4px;border-color:rgba(92,224,190,.52)}
-    .job.tile{transition:translate .25s ease,border-color .25s ease}
+    .job.tile:hover{border-color:rgba(92,224,190,.52)}
   }
 
   /* ---------- Stack ticker ---------- */
@@ -728,6 +765,22 @@
     color:transparent;
   }
   .contact > .wrap > .tile > p{max-width:58ch;margin:0 0 24px}
+  .copy-row{margin-top:16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .copy-btn{
+    appearance:none;
+    font-family:var(--data);
+    font-size:12px;
+    letter-spacing:.04em;
+    color:var(--mist);
+    background:var(--glass);
+    border:1px solid var(--edge);
+    border-radius:999px;
+    padding:9px 16px;
+    cursor:pointer;
+    transition:background .15s ease,border-color .15s ease,color .15s ease;
+  }
+  .copy-btn:hover{background:rgba(127,233,245,.12);border-color:var(--edge-bright);color:var(--fern)}
+  .copy-btn.copied{border-color:var(--jade);color:var(--jade)}
   .colophon{
     margin:28px 0 0;
     font-family:var(--data);
@@ -772,7 +825,7 @@
       animation:none!important;
       transition:none!important;
     }
-    .hero .eyebrow,.name,.role,.spec,.thesis,.actions,.job,.method > div,.history > div,.contact .tile{
+    .hero .eyebrow,.name,.role,.spec,.bio,.thesis,.actions,.job,.method > div,.history > div,.contact .tile{
       opacity:1!important;
       transform:none!important;
     }
@@ -825,15 +878,15 @@
       </div>
       <div class="spec tile">
         <dt>Repositories</dt>
-        <dd><span class="dro" data-count="27">27</span><small>Built and maintained solo this year, with CI on every one.</small></dd>
+        <dd><span class="dro" data-count="39">39</span><small>Built and maintained solo, with automated CI pipelines.</small></dd>
       </div>
       <div class="spec tile">
         <dt>Shipped</dt>
-        <dd><span class="dro" data-count="2">2</span> live<small>Two games published and playable. More in the queue.</small></dd>
+        <dd><span class="dro" data-count="6">6</span> live<small>Web apps, PWAs and games live and playable today.</small></dd>
       </div>
       <div class="spec tile">
         <dt>Flagship build</dt>
-        <dd><span class="dro" data-count="85">85</span>+<small>Permission-gated tools in HomeBot, my local-first AI desktop assistant.</small></dd>
+        <dd><span class="dro" data-count="85">85</span>+<small>Permission-gated tools in HomeBot v1.1, my local-first AI desktop assistant.</small></dd>
       </div>
     </dl>
 
@@ -851,13 +904,13 @@
 </header>
 
 <main>
-<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>TypeScript<b>·</b>Luau<b>·</b>Electron<b>·</b>React<b>·</b>Angular<b>·</b>Firebase<b>·</b>Kotlin<b>·</b>Node.js<b>·</b>Rojo<b>·</b>GitHub Actions<b>·</b>Stripe<b>·</b>Three.js<b>·</b>Ollama<b>·</b>Cloud Run<b>·</b></span><span>TypeScript<b>·</b>Luau<b>·</b>Electron<b>·</b>React<b>·</b>Angular<b>·</b>Firebase<b>·</b>Kotlin<b>·</b>Node.js<b>·</b>Rojo<b>·</b>GitHub Actions<b>·</b>Stripe<b>·</b>Three.js<b>·</b>Ollama<b>·</b>Cloud Run<b>·</b></span></div></div>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>TypeScript<b>·</b>Luau<b>·</b>Electron<b>·</b>React<b>·</b>Next.js<b>·</b>Angular<b>·</b>Firebase<b>·</b>Supabase<b>·</b>Capacitor<b>·</b>Kotlin<b>·</b>Node.js<b>·</b>n8n<b>·</b>Rojo<b>·</b>GitHub Actions<b>·</b>Stripe<b>·</b>Three.js<b>·</b>Ollama<b>·</b>Cloud Run<b>·</b></span><span>TypeScript<b>·</b>Luau<b>·</b>Electron<b>·</b>React<b>·</b>Next.js<b>·</b>Angular<b>·</b>Firebase<b>·</b>Supabase<b>·</b>Capacitor<b>·</b>Kotlin<b>·</b>Node.js<b>·</b>n8n<b>·</b>Rojo<b>·</b>GitHub Actions<b>·</b>Stripe<b>·</b>Three.js<b>·</b>Ollama<b>·</b>Cloud Run<b>·</b></span></div></div>
 
 <section id="work">
   <div class="wrap">
     <div class="sec-head">
       <h2>Selected work</h2>
-      <span class="eyebrow">Six of twenty-seven</span>
+      <span class="eyebrow">Eight of thirty-nine</span>
     </div>
 
     <p class="pw-pointer"><a href="work.html">See the full record &rarr;</a> — every project, with test counts read straight from the source and a rebuild stamp. It refreshes itself daily, so it is never older than the code.</p>
@@ -865,31 +918,55 @@
     <div class="jobs">
     <article class="job tile b4">
       <div class="job-id">Desktop application <span class="tag">Capstone</span></div>
-      <h3><a href="https://github.com/kingithegreat/Sadie">HomeBot</a></h3>
-      <p>A desktop AI assistant that runs on your own machine. Local model inference through Ollama keeps conversations on the computer unless you choose to switch on a cloud model. Every action it can take — reading a file, running a command, opening an app — sits behind a permission gate you approve first, so the assistant is useful without being trusted blindly.</p>
-      <p class="stack">Electron · React · TypeScript · Ollama · SQLite</p>
+      <h3><a href="https://github.com/kingithegreat/Sadie" target="_blank" rel="noopener noreferrer">HomeBot</a></h3>
+      <p>A desktop AI assistant that runs on your own machine. Local model inference through Ollama keeps conversations on the computer unless you choose to switch on a cloud model, alongside local n8n workflow automation and a built-in Media Studio. Every action it can take — reading a file, running a command, opening an app — sits behind a permission gate you approve first, so the assistant is useful without being trusted blindly.</p>
+      <p class="stack">Electron · React · TypeScript · Ollama · SQLite · n8n</p>
       <ul class="figures">
         <li><span>Permission-gated tools</span><span>85+</span></li>
         <li><span>Security layers</span><span>11</span></li>
-        <li><span>Runs offline</span><span>Yes</span></li>
+        <li><span>Release</span><span>v1.1 · Offline-first</span></li>
       </ul>
     </article>
 
     <article class="job tile b2">
-      <div class="job-id">Web application — SaaS</div>
-      <h3><a href="https://businessflow-722923667291.us-central1.run.app">BusinessFlow</a></h3>
+      <div class="job-id">Web application — SaaS <span class="tag live">Live</span></div>
+      <h3><a href="https://businessflow-722923667291.us-central1.run.app" target="_blank" rel="noopener noreferrer">BusinessFlow</a></h3>
       <p>A tool for New Zealand sole traders and small businesses to build a professional web presence and take payment, without hiring anybody. Subscription billing, file uploads, discount codes and per-customer branding. Deployed continuously — a merge to main reaches production in under four minutes.</p>
       <p class="stack">Angular · TypeScript · Node.js SSR · Firebase · Stripe · Google Cloud Run</p>
       <ul class="figures">
         <li><span>Deploy time</span><span>&lt; 4 min</span></li>
         <li><span>CI credentials</span><span>Keyless (WIF)</span></li>
-        <li><span>Billing</span><span>Stripe, live</span></li>
+        <li><span>Billing</span><span>Stripe integrated</span></li>
+      </ul>
+    </article>
+
+    <article class="job tile b3">
+      <div class="job-id">Web application — PWA <span class="tag live">Live</span></div>
+      <h3><a href="https://nuvu-radio.vercel.app" target="_blank" rel="noopener noreferrer">Nuvu Radio</a></h3>
+      <p>Free virtual-live community radio for independent artists. Streams continuous station rotations in a responsive web player backed by Supabase and a local broadcast node.</p>
+      <p class="stack">Next.js · TypeScript · Supabase · Vercel</p>
+      <ul class="figures">
+        <li><span>Platform</span><span>Web PWA</span></li>
+        <li><span>Backend</span><span>Supabase + Node</span></li>
+        <li><span>Hosting</span><span>Vercel</span></li>
+      </ul>
+    </article>
+
+    <article class="job tile b3">
+      <div class="job-id">Web &amp; mobile — game <span class="tag live">Live</span></div>
+      <h3><a href="https://comand.vercel.app" target="_blank" rel="noopener noreferrer">Tactical Command</a></h3>
+      <p>A turn-based squad tactics game in the browser, with low-poly 3D units rendered in WebGL, a campaign, online matchmaking, and a Capacitor 9 Android shell with automated CI release builds.</p>
+      <p class="stack">TypeScript · React · Three.js · Firebase · Capacitor</p>
+      <ul class="figures">
+        <li><span>Web client</span><span>Zero-install PWA</span></li>
+        <li><span>Mobile</span><span>Capacitor Android</span></li>
+        <li><span>Rendering</span><span>WebGL</span></li>
       </ul>
     </article>
 
     <article class="job tile b4">
       <div class="job-id">Game <span class="tag live">Live</span></div>
-      <h3><a href="https://www.roblox.com/games/87172674938276">Gym Simulator</a></h3>
+      <h3><a href="https://www.roblox.com/games/87172674938276" target="_blank" rel="noopener noreferrer">Gym Simulator</a></h3>
       <p>A training-progression game on Roblox. Every stat lives on the server, so nothing can be edited by the client — a rule I set early and never broke. Ships itself: pushing to main builds the place file and publishes it to the live experience automatically.</p>
       <p class="stack">Luau · Rojo · GitHub Actions · Roblox Open Cloud</p>
       <ul class="figures">
@@ -901,7 +978,7 @@
 
     <article class="job tile b2">
       <div class="job-id">Game <span class="tag live">Live</span></div>
-      <h3><a href="https://www.roblox.com/games/73547990625466">Vacuum Palace</a></h3>
+      <h3><a href="https://www.roblox.com/games/73547990625466" target="_blank" rel="noopener noreferrer">Vacuum Palace</a></h3>
       <p>Clear a mansion room by room, upgrade the vacuum, unlock the next floor. Rebuilt the touch controls after playtesting on my own phone showed the game was effectively playing itself — a good reminder that a passing test suite says nothing about whether something is fun.</p>
       <p class="stack">Luau · Rojo · GitHub Actions</p>
       <ul class="figures">
@@ -912,19 +989,20 @@
     </article>
 
     <article class="job tile b3">
-      <div class="job-id">Web application — game</div>
-      <h3><a href="https://comand.vercel.app">Tactical Command</a></h3>
-      <p>A turn-based squad tactics game in the browser, with low-poly 3D units rendered in WebGL, a campaign and online matchmaking. No install, no plugin — it loads in a tab and runs.</p>
-      <p class="stack">TypeScript · React · Three.js · Firebase · Vercel</p>
+      <div class="job-id">Web application — interactive <span class="tag live">Live</span></div>
+      <h3><a href="https://kingithegreat.github.io/ancient-pathways-passport/" target="_blank" rel="noopener noreferrer">Explorer Passport</a></h3>
+      <p>Interactive companion web app for the Leila &amp; Flappy children's educational series, featuring character voice playback, explorer stamps and fast static delivery.</p>
+      <p class="stack">JavaScript · HTML · CSS · GitHub Pages</p>
       <ul class="figures">
-        <li><span>Install required</span><span>None</span></li>
-        <li><span>Rendering</span><span>WebGL</span></li>
+        <li><span>Voice clips</span><span>32 live</span></li>
+        <li><span>Dependencies</span><span>None</span></li>
+        <li><span>Hosting</span><span>GitHub Pages</span></li>
       </ul>
     </article>
 
     <article class="job tile b3">
       <div class="job-id">Mobile application</div>
-      <h3><a href="https://github.com/kingithegreat/slots-game">Pokie Palace</a></h3>
+      <h3><a href="https://github.com/kingithegreat/slots-game" target="_blank" rel="noopener noreferrer">Pokie Palace</a></h3>
       <p>A New Zealand-themed slots game played with virtual coins only — no real money in or out. The interesting part is underneath: the payout maths is tuned to a target return and then verified by simulating two million spins, so the numbers are proven rather than assumed.</p>
       <p class="stack">React 19 · Capacitor · Zustand · Tone.js</p>
       <ul class="figures">
@@ -1040,16 +1118,19 @@
           <span class="lc-v">adenkingi@hotmail.com</span>
           <span class="lc-go">Send a message →</span>
         </a>
-        <a href="https://github.com/kingithegreat">
+        <a href="https://github.com/kingithegreat" target="_blank" rel="noopener noreferrer">
           <span class="lc-k">Code</span>
           <span class="lc-v">github.com/kingithegreat</span>
-          <span class="lc-go">27 repositories →</span>
+          <span class="lc-go">39 repositories →</span>
         </a>
         <a href="cv/aden-kingi-cv.pdf" download>
           <span class="lc-k">Résumé</span>
           <span class="lc-v">View or download CV</span>
           <span class="lc-go">Two-page PDF →</span>
         </a>
+      </div>
+      <div class="copy-row">
+        <button type="button" class="copy-btn" id="copy-email">Copy email address</button>
       </div>
       <p class="colophon">Aden Kingi · Tauranga, New Zealand · Built by hand, no framework, one file.</p>
     </div>
@@ -1334,6 +1415,44 @@
   window.addEventListener('pointermove', function(e){ px = e.clientX; py = e.clientY; }, { passive: true });
   window.addEventListener('pointerdown', function(e){ px = e.clientX; py = e.clientY; lpx = px; lpy = py; }, { passive: true });
   window.JADE_ORB_FRAME = orbFrame; // hooked into the flow-field loop
+})();
+</script>
+<script>
+(function () {
+  var btn = document.getElementById('copy-email');
+  if (!btn) return;
+  var email = 'adenkingi@hotmail.com';
+  var label = btn.textContent;
+  var timer = null;
+  function done() {
+    btn.textContent = 'Copied ' + email + ' ✓';
+    btn.classList.add('copied');
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      btn.textContent = label;
+      btn.classList.remove('copied');
+    }, 2000);
+  }
+  btn.addEventListener('click', function () {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(done).catch(function () {
+        fallbackCopy();
+      });
+    } else {
+      fallbackCopy();
+    }
+  });
+  function fallbackCopy() {
+    var ta = document.createElement('textarea');
+    ta.value = email;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
 })();
 </script>
 </body>

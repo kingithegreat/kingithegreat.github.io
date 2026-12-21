@@ -10,12 +10,14 @@
         {
           "name": "gym-simulator",
           "tests": "src",
-          "what": "Gym progression sim — training rigs, zones, basketball park, rebirth and ascension. The largest of the nine."
+          "what": "Gym progression sim — training rigs, zones, basketball park, rebirth and ascension. The largest of the nine.",
+          "live": "https://www.roblox.com/games/87172674938276"
         },
         {
           "name": "vacuum-palace",
           "tests": "src",
-          "what": "Collection sim — clear rooms, unlock palace wings, pets, prestige floors."
+          "what": "Collection sim — clear rooms, unlock palace wings, pets, prestige floors.",
+          "live": "https://www.roblox.com/games/73547990625466"
         },
         {
           "name": "night-shift",
@@ -87,14 +89,36 @@
       "blurb": "Things with users, or one step from them.",
       "repos": [
         {
+          "name": "Sadie",
+          "what": "HomeBot (v1.1) — local-first Electron/React/TypeScript AI desktop assistant with Ollama inference, 85+ permission-gated tools, local n8n workflow automation and Media Studio."
+        },
+        {
+          "name": "nuvu-radio",
+          "what": "Nuvu Radio — free virtual-live community radio PWA for independent artists, built with Next.js, TypeScript and Supabase on Vercel.",
+          "live": "https://nuvu-radio.vercel.app"
+        },
+        {
+          "name": "ancient-pathways-passport",
+          "what": "Interactive companion web app for the Leila & Flappy kids educational series, featuring 32 live character voice clips.",
+          "live": "https://kingithegreat.github.io/ancient-pathways-passport/"
+        },
+        {
           "name": "comand",
-          "what": "Turn-based squad tactics in the browser — campaign, online matchmaking, Elo, offline-capable PWA.",
+          "what": "Turn-based squad tactics in the browser — campaign, online matchmaking, Elo, offline-capable PWA, plus Capacitor 9 Android shell with CI release workflow.",
           "live": "https://comand.vercel.app"
         },
         {
           "name": "bussnessbuilder",
-          "what": "BusinessFlow — a website builder for small businesses. Angular and TypeScript with Node.js server-side rendering and Firebase, deployed on Cloud Run with Stripe billing. Finished and live.",
+          "what": "BusinessFlow — a website builder for small businesses. Angular and TypeScript with Node.js server-side rendering and Firebase, deployed on Cloud Run with Stripe billing integration. Live on Cloud Run.",
           "live": "https://businessflow-722923667291.us-central1.run.app"
+        },
+        {
+          "name": "slots-game",
+          "what": "Pokie Palace — NZ-themed virtual-coin slots app (React 19, Capacitor, Tone.js) with payout maths verified across 2 million simulated spins."
+        },
+        {
+          "name": "Princess-Ninja",
+          "what": "Android mobile action game built with TypeScript and Capacitor, prepared for Google Play release."
         },
         {
           "name": "pyespa-lawncare-demo",
