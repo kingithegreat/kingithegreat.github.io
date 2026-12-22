@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "aden-hub",
   "synced_nz": "2026-12-22 00:31 NZDT",
-  "auto_refreshed_nz": "2026-12-22 13:19 NZDT",
+  "auto_refreshed_nz": "2026-12-22 22:09 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -109,9 +109,9 @@
       "live_url": "",
       "last_checked": "2026-12-22",
       "github": {
-        "last_commit_sha": "f04aa17",
-        "last_commit_date": "2026-12-21T01:29:06Z",
-        "last_commit_msg": "feat(nba-studio): add NBA Studio card, IPC handlers, and n8n workflow (#",
+        "last_commit_sha": "abb3f16",
+        "last_commit_date": "2026-12-22T01:44:08Z",
+        "last_commit_msg": "feat(jev): send TypeSafe-Danger-Zone-Images header by default (#524)",
         "open_prs": 2
       },
       "live_check": null
@@ -133,7 +133,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 129
+        "latency_ms": 309
       }
     },
     {
@@ -158,7 +158,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 7885
+        "latency_ms": 5926
       }
     },
     {
@@ -175,15 +175,15 @@
       "live_url": "https://comand.vercel.app",
       "last_checked": "2026-12-21",
       "github": {
-        "last_commit_sha": "335afd5",
-        "last_commit_date": "2026-12-20T19:16:32Z",
-        "last_commit_msg": "ci(android): add  GitHub Actions release-aab workflow (#30)",
+        "last_commit_sha": "4b12823",
+        "last_commit_date": "2026-12-20T23:28:29Z",
+        "last_commit_msg": "docs: add universal AGENTS.md and HANDOFF.md for multi-AI continuity",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 428
+        "latency_ms": 112
       }
     },
     {
@@ -269,15 +269,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-22",
       "github": {
-        "last_commit_sha": "d1b2baf",
-        "last_commit_date": "2026-12-21T20:19:20Z",
-        "last_commit_msg": "chore: refresh proof-of-work page (2026-12-21)",
+        "last_commit_sha": "6363b6f",
+        "last_commit_date": "2026-12-22T08:39:07Z",
+        "last_commit_msg": "docs: record WORK_PAT live refresh (23/23 repos, 739 tests)",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 389
+        "latency_ms": 108
       }
     },
     {
@@ -302,7 +302,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 2107
+        "latency_ms": 2205
       }
     },
     {
@@ -338,7 +338,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 7885
+        "latency_ms": 5926
       }
     },
     {
@@ -406,7 +406,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 387
+        "latency_ms": 243
       }
     },
     {
