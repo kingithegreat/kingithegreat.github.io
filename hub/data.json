@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "aden-hub",
   "synced_nz": "2026-12-22 00:31 NZDT",
-  "auto_refreshed_nz": "2026-12-23 18:42 NZDT",
+  "auto_refreshed_nz": "2026-12-24 02:30 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -133,7 +133,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 124
+        "latency_ms": 175
       }
     },
     {
@@ -156,9 +156,9 @@
         "open_prs": 0
       },
       "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 5545
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8001
       }
     },
     {
@@ -183,7 +183,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 219
+        "latency_ms": 231
       }
     },
     {
@@ -269,15 +269,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-22",
       "github": {
-        "last_commit_sha": "899b522",
-        "last_commit_date": "2026-12-22T23:54:32Z",
-        "last_commit_msg": "chore: refresh proof-of-work page (2026-12-22)",
+        "last_commit_sha": "4160519",
+        "last_commit_date": "2026-12-23T05:42:06Z",
+        "last_commit_msg": "chore(hub): auto-refresh live status",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 112
+        "latency_ms": 352
       }
     },
     {
@@ -297,12 +297,12 @@
         "last_commit_sha": "ac6a58f",
         "last_commit_date": "2026-12-05T22:54:04Z",
         "last_commit_msg": "F13: NZD self-service pricing (Starter NZ$29 / Pro NZ$59 / Business NZ$9",
-        "open_prs": 0
+        "open_prs": 1
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 185
+        "latency_ms": 4651
       }
     },
     {
@@ -336,9 +336,9 @@
       "last_checked": "2026-12-17",
       "github": null,
       "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 5545
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8001
       }
     },
     {
@@ -406,7 +406,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 249
+        "latency_ms": 352
       }
     },
     {
