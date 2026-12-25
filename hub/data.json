@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "aden-hub",
   "synced_nz": "2026-12-22 00:31 NZDT",
-  "auto_refreshed_nz": "2026-12-25 11:41 NZDT",
+  "auto_refreshed_nz": "2026-12-25 18:35 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -133,7 +133,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 101
+        "latency_ms": 174
       }
     },
     {
@@ -158,7 +158,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 7641
+        "latency_ms": 6433
       }
     },
     {
@@ -183,7 +183,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 162
+        "latency_ms": 198
       }
     },
     {
@@ -269,15 +269,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-22",
       "github": {
-        "last_commit_sha": "1a3cfc4",
-        "last_commit_date": "2026-12-24T13:38:55Z",
-        "last_commit_msg": "chore(hub): auto-refresh live status",
+        "last_commit_sha": "231a801",
+        "last_commit_date": "2026-12-24T23:39:17Z",
+        "last_commit_msg": "chore: refresh proof-of-work page (2026-12-24)",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 280
+        "latency_ms": 429
       }
     },
     {
@@ -302,7 +302,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 938
+        "latency_ms": 3395
       }
     },
     {
@@ -338,7 +338,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 7641
+        "latency_ms": 6433
       }
     },
     {
@@ -406,7 +406,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 284
+        "latency_ms": 411
       }
     },
     {
