@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "aden-hub",
   "synced_nz": "2026-12-22 00:31 NZDT",
-  "auto_refreshed_nz": "2026-12-26 18:30 NZDT",
+  "auto_refreshed_nz": "2026-12-27 01:47 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -133,7 +133,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 144
+        "latency_ms": 138
       }
     },
     {
@@ -156,9 +156,9 @@
         "open_prs": 0
       },
       "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 7491
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8001
       }
     },
     {
@@ -183,7 +183,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 174
+        "latency_ms": 127
       }
     },
     {
@@ -269,15 +269,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-22",
       "github": {
-        "last_commit_sha": "8bf4f96",
-        "last_commit_date": "2026-12-25T23:29:42Z",
-        "last_commit_msg": "chore: refresh proof-of-work page (2026-12-25)",
+        "last_commit_sha": "21f8654",
+        "last_commit_date": "2026-12-26T05:30:55Z",
+        "last_commit_msg": "chore(hub): auto-refresh live status",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 333
+        "latency_ms": 331
       }
     },
     {
@@ -302,7 +302,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 2887
+        "latency_ms": 3295
       }
     },
     {
@@ -336,9 +336,9 @@
       "last_checked": "2026-12-17",
       "github": null,
       "live_check": {
-        "ok": true,
-        "status": 200,
-        "latency_ms": 7491
+        "ok": false,
+        "status": 0,
+        "latency_ms": 8001
       }
     },
     {
@@ -406,7 +406,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 324
+        "latency_ms": 334
       }
     },
     {
