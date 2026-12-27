@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "aden-hub",
   "synced_nz": "2026-12-22 00:31 NZDT",
-  "auto_refreshed_nz": "2026-12-27 18:20 NZDT",
+  "auto_refreshed_nz": "2026-12-28 01:58 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -133,7 +133,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 104
+        "latency_ms": 143
       }
     },
     {
@@ -158,7 +158,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 6893
+        "latency_ms": 7642
       }
     },
     {
@@ -183,7 +183,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 153
+        "latency_ms": 205
       }
     },
     {
@@ -269,15 +269,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-22",
       "github": {
-        "last_commit_sha": "2afc30f",
-        "last_commit_date": "2026-12-26T22:54:50Z",
-        "last_commit_msg": "chore: refresh proof-of-work page (2026-12-26)",
+        "last_commit_sha": "b2f0a7f",
+        "last_commit_date": "2026-12-27T05:20:27Z",
+        "last_commit_msg": "chore(hub): auto-refresh live status",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 329
+        "latency_ms": 344
       }
     },
     {
@@ -294,15 +294,15 @@
       "live_url": "https://businessflow-722923667291.us-central1.run.app",
       "last_checked": "2026-12-20",
       "github": {
-        "last_commit_sha": "ac6a58f",
-        "last_commit_date": "2026-12-05T22:54:04Z",
-        "last_commit_msg": "F13: NZD self-service pricing (Starter NZ$29 / Pro NZ$59 / Business NZ$9",
-        "open_prs": 1
+        "last_commit_sha": "6a8e80e",
+        "last_commit_date": "2026-12-27T09:03:03Z",
+        "last_commit_msg": "Inbox: make owner enquiry details usable on phones (#64)",
+        "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 3126
+        "latency_ms": 3022
       }
     },
     {
@@ -338,7 +338,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 6893
+        "latency_ms": 7642
       }
     },
     {
@@ -406,7 +406,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 335
+        "latency_ms": 345
       }
     },
     {
