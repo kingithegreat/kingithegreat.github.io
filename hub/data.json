@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "aden-hub",
   "synced_nz": "2026-12-22 00:31 NZDT",
-  "auto_refreshed_nz": "2026-12-29 05:08 NZDT",
+  "auto_refreshed_nz": "2026-12-29 14:42 NZDT",
   "workflow_flags": {
     "delete_superseded": true,
     "prefer_in_place_drive_update": true,
@@ -133,7 +133,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 104
+        "latency_ms": 146
       }
     },
     {
@@ -156,9 +156,9 @@
         "open_prs": 0
       },
       "live_check": {
-        "ok": false,
-        "status": 0,
-        "latency_ms": 8001
+        "ok": true,
+        "status": 200,
+        "latency_ms": 6555
       }
     },
     {
@@ -183,7 +183,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 172
+        "latency_ms": 190
       }
     },
     {
@@ -269,15 +269,15 @@
       "live_url": "https://kingithegreat-github-io.vercel.app",
       "last_checked": "2026-12-22",
       "github": {
-        "last_commit_sha": "919ad04",
-        "last_commit_date": "2026-12-28T05:50:41Z",
+        "last_commit_sha": "64379de",
+        "last_commit_date": "2026-12-28T16:08:57Z",
         "last_commit_msg": "chore(hub): auto-refresh live status",
         "open_prs": 0
       },
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 324
+        "latency_ms": 373
       }
     },
     {
@@ -302,7 +302,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 2942
+        "latency_ms": 2824
       }
     },
     {
@@ -336,9 +336,9 @@
       "last_checked": "2026-12-17",
       "github": null,
       "live_check": {
-        "ok": false,
-        "status": 0,
-        "latency_ms": 8001
+        "ok": true,
+        "status": 200,
+        "latency_ms": 6555
       }
     },
     {
@@ -406,7 +406,7 @@
       "live_check": {
         "ok": true,
         "status": 200,
-        "latency_ms": 358
+        "latency_ms": 371
       }
     },
     {
